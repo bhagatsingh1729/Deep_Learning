@@ -10,6 +10,7 @@ cat << 'EOF' > .gitignore
 *.zip
 *.jpg
 logs/
+Lora/tinyllama_lora/
 
 # Virtual environments & Python cache
 tfenv/
@@ -17,4 +18,6 @@ venv/
 __pycache__/
 .ipynb_checkpoints/
 EOF
+
+*.pth
 
