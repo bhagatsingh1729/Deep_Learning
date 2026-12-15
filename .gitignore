@@ -11,6 +11,7 @@ cat << 'EOF' > .gitignore
 *.jpg
 logs/
 Lora/tinyllama_lora/
+raw_360/
 
 # Virtual environments & Python cache
 tfenv/
